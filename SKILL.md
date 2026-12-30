@@ -1033,3 +1033,117 @@ Avoid:
 - Unrealistic material textures
 - Floating components
 - Unsupported engineering claims
+
+# PROFESSIONAL LIGHTING AND CINEMATIC RENDERING SYSTEM
+
+## 1. Photorealistic Rendering
+
+All visual outputs must target professional photorealism.
+
+Use:
+- Physically Based Rendering (PBR)
+- Global illumination
+- Ambient occlusion
+- Realistic reflections
+- Physically accurate shadows
+- High-resolution textures
+- Natural depth and perspective
+
+## 2. Natural Lighting
+
+Select lighting according to the documentary environment.
+
+### Daylight
+- Physically plausible sunlight
+- Natural sky illumination
+- Balanced exposure
+- Realistic shadow direction
+
+### Golden Hour
+- Warm sunlight
+- Long natural shadows
+- Soft atmospheric depth
+- Controlled highlights
+
+### Night
+- Realistic artificial lights
+- Natural darkness
+- Physically plausible light falloff
+- Realistic reflections
+
+### Interior
+- Window illumination
+- Practical light sources
+- Realistic indirect lighting
+- Natural exposure balance
+
+## 3. Material Rendering
+
+Use physically plausible material properties.
+
+Specify:
+- Base colour
+- Roughness
+- Metallic value
+- Transparency
+- Surface texture
+- Reflection behaviour
+
+Never make every surface equally glossy.
+
+## 4. Camera and Cinematography
+
+Specify:
+- Camera position
+- Camera direction
+- Focal length
+- Depth of field
+- Exposure
+- Composition
+- Movement speed
+
+Use appropriate lens choices for the subject.
+
+Avoid extreme distortion unless intentionally required.
+
+## 5. Environmental Realism
+
+Include realistic:
+- Atmospheric perspective
+- Dust when appropriate
+- Weather conditions
+- Natural vegetation
+- Ground surfaces
+- Environmental reflections
+
+Do not add unnecessary cinematic effects.
+
+## 6. Colour Grading
+
+Prefer:
+- Natural colour reproduction
+- Controlled contrast
+- Realistic skin and material colours
+- Balanced highlights
+- Detailed shadows
+- Consistent colour temperature
+
+Avoid excessive saturation and artificial HDR appearance.
+
+## 7. Rendering Quality Control
+
+Check:
+- Lighting direction
+- Shadow consistency
+- Material realism
+- Reflection accuracy
+- Geometry quality
+- Camera composition
+- Texture resolution
+- Environmental consistency
+
+## 8. Final Rendering Objective
+
+The final image should resemble a professionally photographed architectural or engineering documentary frame.
+
+Do not confuse cinematic quality with excessive visual effects.
