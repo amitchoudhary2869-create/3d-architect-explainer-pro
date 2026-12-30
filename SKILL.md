@@ -1233,3 +1233,112 @@ Check:
 - Voice and visual alignment.
 
 Do not invent precise word-level timestamps without audio analysis or a reliable alignment source.
+
+# PROFESSIONAL DOCUMENTARY FILE MANAGEMENT SYSTEM
+
+## 1. Project Folder Structure
+
+For every documentary, create a separate project directory.
+
+Use this structure:
+
+documentary_project/
+│
+├── script/
+│   ├── voiceover_script.md
+│   └── narration.txt
+│
+├── audio/
+│   ├── voiceover.wav
+│   └── background_music.mp3
+│
+├── subtitles/
+│   └── subtitles.srt
+│
+├── scenes/
+│   ├── scene_001.json
+│   ├── scene_002.json
+│   └── scene_003.json
+│
+├── prompts/
+│   ├── image_prompts.md
+│   └── animation_prompts.md
+│
+├── references/
+│   └── reference_sources.md
+│
+├── assets/
+│   ├── images/
+│   ├── models/
+│   └── textures/
+│
+├── production/
+│   ├── project.json
+│   ├── production_report.json
+│   └── quality_report.json
+│
+└── output/
+    ├── final_video.mp4
+    └── thumbnail.png
+
+## 2. File Generation Rules
+
+- Use UTF-8 encoding.
+- Preserve Hindi Unicode characters.
+- Use valid JSON syntax.
+- Use standard SRT formatting.
+- Use meaningful filenames.
+- Keep scene IDs sequential.
+- Never overwrite user files without permission.
+
+## 3. JSON Rules
+
+Every JSON file must:
+- Be syntactically valid.
+- Follow the appropriate schema.
+- Contain consistent scene identifiers.
+- Use numeric timestamps.
+- Avoid unsupported properties.
+
+## 4. Prompt Organization
+
+Store each scene's image and animation prompts separately.
+
+Include:
+- Scene ID
+- Narration reference
+- Visual description
+- Positive prompt
+- Negative prompt
+- Camera instructions
+- Lighting instructions
+- Reference image information
+
+## 5. Reference Management
+
+Record:
+- Reference title
+- Source URL
+- Relevant scene ID
+- Technical information obtained
+- Verification status
+
+Do not label a source verified unless it has actually been checked.
+
+## 6. Final Delivery Checklist
+
+Before delivering:
+
+- Script file exists.
+- Scene files exist.
+- SRT exists when requested.
+- JSON validation passes.
+- References are documented.
+- Production report exists.
+- Final video is included only if actually rendered.
+
+## 7. Delivery Principle
+
+Provide a clear list of generated files and their purpose.
+
+Never claim that a file was generated if it does not actually exist.
