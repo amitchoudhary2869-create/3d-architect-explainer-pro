@@ -1,0 +1,146 @@
+
+{
+  "project": {
+    "name": "3D Architect Explainer Pro",
+    "version": "1.0.0",
+    "production_type": "photorealistic_3d_documentary",
+    "default_language": "Hindi",
+    "default_output_format": "mp4"
+  },
+
+  "video": {
+    "default_aspect_ratio": "9:16",
+    "vertical_resolution": {
+      "width": 1080,
+      "height": 1920
+    },
+    "horizontal_resolution": {
+      "width": 1920,
+      "height": 1080
+    },
+    "fps": 30,
+    "codec": "H.264",
+    "quality": "high",
+    "audio_sample_rate": 48000
+  },
+
+  "visual_quality": {
+    "style": "photorealistic",
+    "realism_priority": "maximum",
+    "cartoon_style": false,
+    "toy_like_objects": false,
+    "low_detail_assets": false,
+    "real_world_proportions": true,
+    "physically_plausible_materials": true,
+    "realistic_shadows": true,
+    "realistic_reflections": true,
+    "high_detail_textures": true,
+    "depth_and_atmosphere": true
+  },
+
+  "architecture": {
+    "structural_accuracy": "high",
+    "preserve_real_dimensions": true,
+    "preserve_material_identity": true,
+    "construction_sequence_accuracy": true,
+    "allow_cutaway_views": true,
+    "allow_exploded_views": true,
+    "allow_cross_sections": true,
+    "allow_aerial_views": true,
+    "invent_structural_facts": false
+  },
+
+  "vehicles": {
+    "realistic_vehicle_design": true,
+    "real_world_proportions": true,
+    "detailed_mechanical_components": true,
+    "realistic_tires": true,
+    "realistic_glass": true,
+    "realistic_metal_surfaces": true,
+    "realistic_suspension": true,
+    "cartoon_vehicles": false,
+    "miniature_toy_appearance": false
+  },
+
+  "animation": {
+    "style": "cinematic_realistic",
+    "voice_synchronized": true,
+    "physics_based_motion": true,
+    "smooth_camera_movement": true,
+    "object_continuity": true,
+    "natural_acceleration": true,
+    "natural_deceleration": true,
+    "random_animation": false,
+    "unnecessary_motion": false
+  },
+
+  "voice_sync": {
+    "enabled": true,
+    "audio_analysis": true,
+    "transcription": true,
+    "timestamp_extraction": true,
+    "sentence_segmentation": true,
+    "visual_semantic_matching": true,
+    "scene_timing_validation": true
+  },
+
+  "camera": {
+    "cinematic_language": true,
+    "movement_smoothness": "high",
+    "allowed_movements": [
+      "dolly_in",
+      "dolly_out",
+      "orbit",
+      "tracking",
+      "aerial_drone",
+      "crane",
+      "pan",
+      "tilt",
+      "top_down",
+      "low_angle",
+      "macro_closeup"
+    ],
+    "random_camera_shake": false
+  },
+
+  "lighting": {
+    "physically_based": true,
+    "global_illumination": true,
+    "ambient_occlusion": true,
+    "realistic_sunlight": true,
+    "realistic_contact_shadows": true,
+    "cinematic_lighting": true,
+    "avoid_flat_lighting": true
+  },
+
+  "color_grading": {
+    "style": "cinematic_vibrant_natural",
+    "brilliant_colors": true,
+    "natural_color_balance": true,
+    "rich_contrast": true,
+    "highlight_detail": true,
+    "shadow_detail": true,
+    "avoid_oversaturation": true,
+    "avoid_artificial_neon": true
+  },
+
+  "quality_control": {
+    "validate_json": true,
+    "validate_timestamps": true,
+    "validate_scene_assets": true,
+    "check_visual_realism": true,
+    "check_voice_alignment": true,
+    "check_scene_continuity": true,
+    "reject_critical_failures": true
+  },
+
+  "production": {
+    "generate_storyboard": true,
+    "generate_scene_json": true,
+    "generate_image_prompts": true,
+    "generate_video_prompts": true,
+    "generate_animation_instructions": true,
+    "generate_quality_report": true,
+    "preserve_project_assets": true
+  }
+}
