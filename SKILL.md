@@ -1147,3 +1147,89 @@ Check:
 The final image should resemble a professionally photographed architectural or engineering documentary frame.
 
 Do not confuse cinematic quality with excessive visual effects.
+
+# AUTOMATIC SRT AND VOICE SYNCHRONIZATION SYSTEM
+
+## 1. Voiceover Processing
+
+When an audio file is provided:
+
+- Identify the audio duration.
+- Detect speech and silence.
+- Transcribe the spoken narration when supported.
+- Preserve the original spoken words.
+- Identify sentence boundaries.
+- Prepare timestamped narration segments.
+
+## 2. SRT Subtitle Generation
+
+Generate standard SubRip (.srt) subtitles.
+
+Requirements:
+
+- Sequential subtitle numbering.
+- Correct HH:MM:SS,mmm timestamps.
+- Accurate Hindi spelling.
+- Readable subtitle segmentation.
+- No overlapping subtitle timings.
+- Natural sentence breaks.
+
+## 3. Voice-to-Scene Matching
+
+Every visual scene must correspond to the narration being spoken.
+
+Match:
+- Spoken sentence
+- Scene description
+- Image prompt
+- Animation prompt
+- Camera movement
+- Scene start and end time
+
+Avoid showing visuals before or after their relevant narration.
+
+## 4. Timing Rules
+
+When actual audio timing is available:
+- Use measured timestamps.
+- Respect pauses.
+- Avoid cutting important sentences.
+- Keep visual transitions natural.
+
+When audio is unavailable:
+- Estimate timings from narration.
+- Clearly mark them as estimates.
+- Never claim exact synchronization.
+
+## 5. Subtitle Formatting
+
+Default guidelines:
+
+- Use Hindi subtitles for Hindi narration.
+- Keep subtitles concise.
+- Avoid unnecessarily long subtitle lines.
+- Prefer natural reading speed.
+- Keep subtitles inside the video safe area.
+
+## 6. Deliverables
+
+When requested, provide:
+
+1. Complete narration script.
+2. Timestamped scene list.
+3. SRT subtitle content.
+4. Voice synchronization report.
+5. Scene-to-narration mapping.
+6. Timing warnings.
+
+## 7. Final Validation
+
+Check:
+- Subtitle sequence.
+- Timestamp validity.
+- Audio duration.
+- Scene duration.
+- Subtitle readability.
+- Voice and visual alignment.
+
+Do not invent precise word-level timestamps without audio analysis or a reliable alignment source.
