@@ -1,0 +1,107 @@
+
+{
+  "project_info": {
+    "project_id": "architect_doc_001",
+    "project_name": "Untitled Architecture Documentary",
+    "project_category": "architecture",
+    "project_language": "Hindi",
+    "documentary_type": "educational_explainer",
+    "version": "1.0.0"
+  },
+
+  "input": {
+    "script_file": "input/script.txt",
+    "voice_file": "input/voiceover.mp3",
+    "reference_images_directory": "assets/references/",
+    "reference_video_directory": "assets/reference_videos/"
+  },
+
+  "video_settings": {
+    "aspect_ratio": "9:16",
+    "resolution": "1080x1920",
+    "fps": 30,
+    "target_quality": "photorealistic_cinematic",
+    "render_format": "mp4"
+  },
+
+  "documentary_style": {
+    "visual_style": "ultra_photorealistic_3d",
+    "presentation_style": "cinematic_architectural_documentary",
+    "real_world_accuracy": true,
+    "visual_storytelling": true,
+    "dramatic_reveals": true,
+    "educational_visualization": true
+  },
+
+  "architecture_settings": {
+    "subject_name": "To Be Defined",
+    "historical_accuracy": true,
+    "structural_accuracy": true,
+    "material_accuracy": true,
+    "construction_sequence": true,
+    "foundation_visualization": true,
+    "structural_cutaways": true,
+    "exploded_views": true,
+    "cross_section_visualization": true,
+    "aerial_visualization": true
+  },
+
+  "scene_settings": {
+    "automatic_scene_segmentation": true,
+    "voice_based_scene_selection": true,
+    "semantic_visual_matching": true,
+    "scene_continuity": true,
+    "avoid_unrelated_visuals": true,
+    "minimum_scene_information": true,
+    "scene_transition_style": "cinematic_smooth"
+  },
+
+  "audio_settings": {
+    "voiceover_priority": true,
+    "preserve_original_voice": true,
+    "automatic_audio_alignment": true,
+    "background_music": true,
+    "sound_effects": true,
+    "music_volume": 0.15,
+    "voice_volume": 1.0,
+    "sound_effect_volume": 0.25
+  },
+
+  "camera_settings": {
+    "primary_camera_style": "cinematic_documentary",
+    "aerial_shots": true,
+    "macro_details": true,
+    "architectural_orbits": true,
+    "tracking_shots": true,
+    "smooth_transitions": true
+  },
+
+  "colour_settings": {
+    "colour_profile": "cinematic_vibrant",
+    "natural_material_colours": true,
+    "brilliant_colours": true,
+    "realistic_highlights": true,
+    "rich_shadows": true,
+    "consistent_colour_grading": true
+  },
+
+  "asset_settings": {
+    "use_reference_images": true,
+    "reuse_consistent_objects": true,
+    "realistic_vehicles": true,
+    "realistic_machinery": true,
+    "realistic_buildings": true,
+    "realistic_environment": true,
+    "preserve_object_identity": true
+  },
+
+  "output": {
+    "storyboard_directory": "output/storyboard/",
+    "scene_json_directory": "output/scenes/",
+    "image_directory": "output/images/",
+    "video_directory": "output/videos/",
+    "subtitle_directory": "output/subtitles/",
+    "final_video_directory": "output/final/",
+    "quality_report": "output/quality_report.json"
+  }
+}
