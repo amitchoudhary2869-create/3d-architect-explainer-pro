@@ -1,0 +1,84 @@
+
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.com/3d-architect-explainer/project.schema.json",
+  "title": "3D Architect Explainer Project",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "project_name",
+    "video",
+    "scenes"
+  ],
+  "properties": {
+    "project_name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "description": {
+      "type": "string"
+    },
+    "language": {
+      "type": "string",
+      "default": "Hindi"
+    },
+    "video": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "aspect_ratio",
+        "width",
+        "height",
+        "fps"
+      ],
+      "properties": {
+        "aspect_ratio": {
+          "type": "string",
+          "enum": ["9:16", "16:9"]
+        },
+        "width": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "height": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "fps": {
+          "type": "integer",
+          "enum": [24, 25, 30, 60]
+        },
+        "quality": {
+          "type": "string",
+          "enum": [
+            "standard",
+            "high",
+            "ultra"
+          ]
+        }
+      }
+    },
+    "scenes": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "scene.schema.json"
+      }
+    },
+    "audio": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "voiceover_path": {
+          "type": ["string", "null"]
+        },
+        "music_path": {
+          "type": ["string", "null"]
+        }
+      }
+    },
+    "output_directory": {
+      "type": "string"
+    }
+  }
+}
