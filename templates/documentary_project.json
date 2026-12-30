@@ -1,0 +1,71 @@
+
+{
+  "project_name": "Ram Mandir 3D Documentary",
+  "description": "Photorealistic architectural documentary explaining the construction and structure of Ram Mandir.",
+  "language": "Hindi",
+  "video": {
+    "aspect_ratio": "16:9",
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "quality": "ultra"
+  },
+  "scenes": [
+    {
+      "scene_id": "scene_001",
+      "start_time": 0,
+      "end_time": 8,
+      "narration": "अयोध्या में बना भव्य राम मंदिर भारतीय वास्तुकला का एक अद्भुत उदाहरण है।",
+      "visual_description": "A photorealistic cinematic aerial reveal of the complete Ram Mandir in Ayodhya, realistic sandstone architecture, intricate carvings, natural daylight, accurately proportioned temple structure, realistic surroundings.",
+      "visual_type": "architecture",
+      "camera": {
+        "movement": "aerial_reveal",
+        "angle": "high_angle",
+        "lens_mm": 35,
+        "duration": 8
+      },
+      "aspect_ratio": "16:9",
+      "reference_ids": [],
+      "notes": "Use verified architectural references. Do not invent structural details."
+    },
+    {
+      "scene_id": "scene_002",
+      "start_time": 8,
+      "end_time": 16,
+      "narration": "इस मंदिर के निर्माण में पारंपरिक भारतीय नागर शैली का इस्तेमाल किया गया।",
+      "visual_description": "Photorealistic architectural close-up showing the Nagara style temple shikhara, detailed stone carvings, realistic sandstone texture, physically accurate sunlight and shadows.",
+      "visual_type": "architecture",
+      "camera": {
+        "movement": "slow_push_in",
+        "angle": "low_angle",
+        "lens_mm": 50,
+        "duration": 8
+      },
+      "aspect_ratio": "16:9",
+      "reference_ids": [],
+      "notes": "Match the actual architectural design using reliable references."
+    },
+    {
+      "scene_id": "scene_003",
+      "start_time": 16,
+      "end_time": 24,
+      "narration": "मंदिर की संरचना को समझने के लिए आइए इसके अलग-अलग हिस्सों को देखते हैं।",
+      "visual_description": "Accurate architectural 3D cutaway and exploded view of a temple structure, showing structural components separately with realistic stone materials, precise alignment and technical documentary presentation.",
+      "visual_type": "exploded_view",
+      "camera": {
+        "movement": "slow_orbit",
+        "angle": "isometric",
+        "lens_mm": 45,
+        "duration": 8
+      },
+      "aspect_ratio": "16:9",
+      "reference_ids": [],
+      "notes": "Do not fabricate actual construction dimensions or hidden structural details."
+    }
+  ],
+  "audio": {
+    "voiceover_path": "assets/audio/voiceover.wav",
+    "music_path": "assets/audio/background_music.mp3"
+  },
+  "output_directory": "output/ram_mandir"
+}
