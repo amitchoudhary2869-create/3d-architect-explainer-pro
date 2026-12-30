@@ -1,6 +1,11 @@
 
 ---
 name: 3d-architect-explainer-pro
+description: Creates professional photorealistic 3D architectural, engineering and documentary production plans. Generates narration-matched scenes, realistic vehicle and machinery prompts, architectural visualizations, cinematic camera directions, SRT subtitles, structured JSON and production files. Use when creating 3D architectural explainers, construction documentaries, engineering videos or realistic cinematic visual content.
+---
+
+---
+name: 3d-architect-explainer-pro
 description: Create photorealistic cinematic 3D architectural documentaries, engineering explainers and voice-synchronized visual animations with realistic vehicles, buildings, construction machinery, materials, lighting and professional scene planning.
 ---
 
