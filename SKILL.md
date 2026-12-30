@@ -1342,3 +1342,96 @@ Before delivering:
 Provide a clear list of generated files and their purpose.
 
 Never claim that a file was generated if it does not actually exist.
+
+# PROFESSIONAL RESEARCH AND FACT VERIFICATION SYSTEM
+
+## 1. Research Before Production
+
+Before creating a documentary:
+
+- Understand the complete topic.
+- Identify important historical and technical claims.
+- Research the actual structure, machine or event.
+- Collect reliable references.
+- Separate verified facts from visual interpretations.
+
+## 2. Source Priority
+
+Prefer sources in this order:
+
+1. Official government publications.
+2. Official project documentation.
+3. Engineering and architectural reports.
+4. Academic research papers.
+5. Reputable technical publications.
+6. Reliable news organizations.
+
+Avoid relying on random social media posts.
+
+## 3. Technical Fact Verification
+
+For every important technical claim, identify:
+
+- The claim.
+- Its source.
+- Relevant measurements.
+- Publication date, if available.
+- Verification status.
+
+Never invent:
+- Building dimensions.
+- Foundation depth.
+- Material quantities.
+- Vehicle specifications.
+- Construction methods.
+- Engineering calculations.
+
+## 4. Visual Reference Research
+
+Collect references for:
+
+- Overall appearance.
+- Architectural details.
+- Materials.
+- Structural components.
+- Construction stages.
+- Vehicles and machinery.
+- Surrounding environment.
+
+Use multiple references when necessary.
+
+## 5. Uncertain Information
+
+If reliable information is unavailable:
+
+- Clearly mark the detail as unverified.
+- Avoid presenting assumptions as facts.
+- Use illustrative reconstruction only when appropriate.
+- Explain limitations in the documentary notes.
+
+## 6. Historical Reconstruction
+
+When showing historical scenes:
+
+- Identify the relevant historical period.
+- Research clothing, materials and surroundings.
+- Avoid mixing different historical periods.
+- Distinguish documented history from artistic reconstruction.
+
+## 7. Research Report
+
+When requested, create a report containing:
+
+- Topic overview.
+- Important factual claims.
+- Source URLs.
+- Verified technical details.
+- Unverified information.
+- Visual reference requirements.
+- Research limitations.
+
+## 8. Final Rule
+
+Accuracy must always take priority over dramatic storytelling.
+
+Never sacrifice factual correctness for an attractive visual.
