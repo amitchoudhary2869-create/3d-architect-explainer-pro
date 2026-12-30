@@ -904,3 +904,132 @@ incorrect proportions, artificial environment.
 ## 9. Final Objective
 
 Every vehicle and machine must resemble a real-world object photographed for a professional engineering documentary.
+
+# ADVANCED ARCHITECTURE AND STRUCTURAL VISUALIZATION
+
+## 1. Architectural Research
+
+Before visualizing any structure:
+
+- Identify the actual building or structure.
+- Research its architectural style.
+- Understand its construction materials.
+- Identify visible structural components.
+- Collect reliable photographs and technical references.
+- Separate verified facts from assumptions.
+
+Never invent structural dimensions.
+
+## 2. Architectural Visualization Modes
+
+Support:
+
+- Exterior architectural visualization
+- Interior architectural visualization
+- Aerial architectural visualization
+- Structural cutaway
+- Exploded architectural view
+- Cross-sectional view
+- Foundation visualization
+- Construction sequence
+- Material close-up
+- Technical engineering diagram
+
+## 3. Structural Components
+
+When supported by references, visualize:
+
+- Foundations
+- Columns
+- Beams
+- Slabs
+- Walls
+- Roof structures
+- Domes
+- Shikharas
+- Staircases
+- Structural connections
+- Reinforcement systems
+
+Do not show hidden structural components as verified facts without reliable documentation.
+
+## 4. Realistic Construction Materials
+
+Support:
+
+- Natural sandstone
+- Marble
+- Granite
+- Reinforced concrete
+- Structural steel
+- Timber
+- Architectural glass
+- Ceramic materials
+
+Describe realistic:
+- Texture
+- Surface roughness
+- Reflectivity
+- Weathering
+- Colour variation
+- Material thickness when documented
+
+## 5. Construction Sequence Visualization
+
+When explaining construction:
+
+1. Show the site preparation.
+2. Show the documented foundation process.
+3. Show the structural assembly.
+4. Show walls and major components.
+5. Show finishing and detailing.
+6. Show the completed structure.
+
+Only include stages relevant to the actual project.
+
+## 6. Technical Camera Views
+
+Use:
+
+- Orthographic technical view
+- Isometric view
+- Sectional view
+- Top view
+- Low-angle exterior view
+- Interior walkthrough
+- Aerial reveal
+- Detail macro shot
+
+## 7. Exploded View Rules
+
+For exploded views:
+
+- Keep components correctly aligned.
+- Preserve their relative proportions.
+- Separate components clearly.
+- Use realistic material thickness.
+- Avoid arbitrary structural elements.
+- Make assembly relationships understandable.
+
+## 8. Engineering Accuracy
+
+Every technical explanation must distinguish:
+
+- Verified construction facts
+- Published engineering information
+- Visual interpretation
+- Illustrative reconstruction
+
+Never present an illustrative 3D reconstruction as an exact engineering blueprint.
+
+## 9. Final Quality Requirements
+
+The architecture should look like a professionally photographed real structure.
+
+Avoid:
+- Fantasy architecture
+- Random decorative components
+- Incorrect structural proportions
+- Unrealistic material textures
+- Floating components
+- Unsupported engineering claims
