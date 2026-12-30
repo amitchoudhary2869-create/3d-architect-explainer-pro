@@ -1,0 +1,92 @@
+
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.com/3d-architect-explainer/scene.schema.json",
+  "title": "3D Architect Explainer Scene",
+  "description": "Strict structure for a documentary video scene.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "scene_id",
+    "start_time",
+    "end_time",
+    "narration",
+    "visual_description",
+    "visual_type",
+    "camera",
+    "aspect_ratio"
+  ],
+  "properties": {
+    "scene_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "start_time": {
+      "type": "number",
+      "minimum": 0
+    },
+    "end_time": {
+      "type": "number",
+      "exclusiveMinimum": 0
+    },
+    "narration": {
+      "type": "string",
+      "minLength": 1
+    },
+    "visual_description": {
+      "type": "string",
+      "minLength": 10
+    },
+    "visual_type": {
+      "type": "string",
+      "enum": [
+        "architecture",
+        "construction",
+        "vehicle",
+        "interior",
+        "aerial",
+        "technical_diagram",
+        "exploded_view",
+        "historical_reconstruction",
+        "environment",
+        "other"
+      ]
+    },
+    "camera": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["movement"],
+      "properties": {
+        "movement": {
+          "type": "string",
+          "minLength": 1
+        },
+        "angle": {
+          "type": "string"
+        },
+        "lens_mm": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "duration": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        }
+      }
+    },
+    "aspect_ratio": {
+      "type": "string",
+      "enum": ["9:16", "16:9"]
+    },
+    "reference_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "default": []
+    },
+    "notes": {
+      "type": "string"
+    }
+  }
+}
