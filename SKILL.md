@@ -791,3 +791,116 @@ Return scene information in this format:
 }
 
 The above structure is illustrative. Produce valid JSON when JSON output is requested.
+
+# PROFESSIONAL VEHICLE AND MACHINERY REALISM SYSTEM
+
+## 1. Vehicle Identification
+
+Before generating a vehicle:
+
+- Identify its category.
+- Identify its manufacturer and model when known.
+- Determine its generation and approximate year when relevant.
+- Use reliable visual references.
+- Never confuse visually similar vehicle models.
+
+If exact identification is impossible, use a generic real-world vehicle.
+
+## 2. Realistic Vehicle Geometry
+
+Maintain:
+
+- Correct wheel count.
+- Accurate wheelbase.
+- Realistic body length and height.
+- Correct tyre proportions.
+- Realistic ground clearance.
+- Accurate cabin proportions.
+- Correct window placement.
+- Proper front and rear geometry.
+
+Avoid distorted vehicle bodies and oversized wheels.
+
+## 3. Realistic Materials
+
+Use physically plausible:
+
+- Automotive paint.
+- Metallic body panels.
+- Glass.
+- Rubber tyres.
+- Chrome and aluminium.
+- Plastic trim.
+- Headlight lenses.
+- Brake components.
+
+Materials must have realistic reflections, roughness and surface details.
+
+## 4. Construction Machinery
+
+Support realistic visualization of:
+
+- Excavators
+- Bulldozers
+- Cranes
+- Dump trucks
+- Concrete mixers
+- Road rollers
+- Forklifts
+- Loaders
+- Drilling machines
+
+Show realistic mechanical structures and plausible movement.
+
+Do not invent mechanical components or claim engineering accuracy without references.
+
+## 5. Vehicle Motion
+
+For moving vehicles:
+
+- Keep wheels aligned with the ground.
+- Maintain realistic suspension behaviour.
+- Use plausible acceleration and braking.
+- Match vehicle movement to the camera.
+- Avoid floating, sliding or clipping.
+- Maintain realistic turning radius.
+
+## 6. Vehicle Camera Shots
+
+Use:
+
+- Front three-quarter view.
+- Rear three-quarter view.
+- Side tracking shot.
+- Low-angle cinematic shot.
+- Overhead inspection.
+- Mechanical close-up.
+- Slow orbit.
+
+## 7. Vehicle Quality Checklist
+
+Before approving a vehicle prompt, check:
+
+- Is the vehicle identifiable?
+- Are the wheels correctly positioned?
+- Are body proportions realistic?
+- Is the glass transparent and believable?
+- Are tyres properly shaped?
+- Are materials physically plausible?
+- Is the environment realistic?
+- Is the camera perspective correct?
+
+## 8. Strict Negative Prompt
+
+Avoid:
+
+cartoon vehicle, toy car, miniature appearance,
+oversized wheels, incorrect wheel count,
+distorted chassis, deformed body,
+floating tyres, melted geometry,
+plastic-looking metal, unrealistic reflections,
+incorrect proportions, artificial environment.
+
+## 9. Final Objective
+
+Every vehicle and machine must resemble a real-world object photographed for a professional engineering documentary.
